@@ -1,9 +1,9 @@
 {
     "name": "ruby",
     "description": "A Ghost theme, streamlined and searchable",
-    "version": "2.0.0",
+    "version": "3.0.0",
     "engines": {
-        "ghost": ">=5.0.0"
+        "ghost": ">=6.0.0"
     },
     "license": "MIT",
         "author": {
