@@ -7,9 +7,11 @@
                 <main class="site-main">
                     {{#post}}
                         <article
-                            class="{{post_class}}{{#unless feature_image}} no-image{{/unless}} single u-shadow">
-                            {{> post-header tag="h1" hide_link=true}}
-                            {{> post-media with_caption=true}}
+                            class="{{post_class}} single u-shadow">
+                            {{#match @page.show_title_and_feature_image}}
+                                {{> post-header tag="h1" hide_link=true}}
+                                {{> post-media with_caption=true}}
+                            {{/match}}
                             <div class="post-wrapper">
                                 <div class="post-content u-text-format">
                                     {{content}}
