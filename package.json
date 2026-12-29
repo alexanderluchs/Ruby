@@ -3,8 +3,7 @@
     "description": "A Ghost theme, streamlined and searchable",
     "version": "2.0.0",
     "engines": {
-        "ghost": ">=4.0.0",
-        "ghost-api": "v4"
+        "ghost": ">=5.0.0"
     },
     "license": "MIT",
         "author": {
@@ -18,6 +17,7 @@
         "ghost-theme"
     ],
     "config": {
+        "card_assets": true,
         "posts_per_page": 64,
         "image_sizes": {
             "xs": {
@@ -51,7 +51,7 @@
         "autoprefixer": "10.3.1",
         "beeper": "2.1.0",
         "cssnano": "5.0.7",
-        "gscan": "4.2.1",
+        "gscan": "6.8.0",
         "gulp": "4.0.2",
         "gulp-concat": "2.6.1",
         "gulp-livereload": "4.0.2",
